@@ -1,0 +1,28 @@
+Pro Site Zipper — Rapor
+Kaynak sayfa : https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/login
+Tarih        : 2026-12-13T09:15:44.961Z
+
+TARAMA:
+ - Smart Scan: 30183 ms beklendi (üst sınıra ulaşıldı)
+ - Gömülen global state objeleri (4): __lovableEvents, __lovablePreviewSupabase, __TSR_ROUTER__, __TSS_START_OPTIONS__
+ - Düzleştirilen (açık) shadow DOM sayısı: 0
+
+DAHIL EDILEN (14):
+ [+] js/events.1aaeb38f4bee2c20.js  <-  https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/__l5e/events.1aaeb38f4bee2c20.js
+ [+] js/lovable.js  <-  https://cdn.gpteng.co/lovable.js
+ [+] css/css_1.css  <-  https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap
+ [+] favicon.svg  <-  https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/favicon.svg
+ [+] css/styles-BP8BVbQy.css  <-  https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/assets/styles-BP8BVbQy.css
+ [+] js/index-DnOszmrF.js  <-  https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/assets/index-DnOszmrF.js
+ [+] forgot-password/index.html  <-  https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/forgot-password
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2
+ [+] fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2  <-  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2
+
+ATLANAN (0):
+
+BASARISIZ (0):

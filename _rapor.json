@@ -1,0 +1,91 @@
+{
+  "source": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/login",
+  "domain": "id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app",
+  "date": "2026-12-13T09:15:44.961Z",
+  "included": [
+    {
+      "url": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/__l5e/events.1aaeb38f4bee2c20.js",
+      "path": "js/events.1aaeb38f4bee2c20.js",
+      "size": 34695
+    },
+    {
+      "url": "https://cdn.gpteng.co/lovable.js",
+      "path": "js/lovable.js",
+      "size": 467116
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap",
+      "path": "css/css_1.css",
+      "size": 7413
+    },
+    {
+      "url": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/favicon.svg",
+      "path": "favicon.svg",
+      "size": 449
+    },
+    {
+      "url": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/assets/styles-BP8BVbQy.css",
+      "path": "css/styles-BP8BVbQy.css",
+      "size": 106140
+    },
+    {
+      "url": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/assets/index-DnOszmrF.js",
+      "path": "js/index-DnOszmrF.js",
+      "size": 675434
+    },
+    {
+      "url": "https://id-preview--33acc42b-e6b0-46bb-ac7a-6b285c42e22c.lovable.app/forgot-password",
+      "path": "forgot-password/index.html",
+      "size": 21899
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+      "size": 25988
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+      "size": 18780
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+      "size": 11332
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+      "size": 18908
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+      "size": 10300
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+      "size": 85164
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "path": "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "size": 48368
+    }
+  ],
+  "skipped": [],
+  "failed": [],
+  "scan": {
+    "embeddedGlobals": [
+      "__lovableEvents",
+      "__lovablePreviewSupabase",
+      "__TSR_ROUTER__",
+      "__TSS_START_OPTIONS__"
+    ],
+    "idleTimedOut": true,
+    "idleWaitMs": 30183,
+    "shadowRootsFlattened": 0,
+    "smartScanUsed": true
+  }
+}
